@@ -3,3 +3,26 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+.btn-netflix {
+    background-color: #E50914;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    padding: 17px 30px;
+    font-size: 22px;
+    font-weight: 700;
+    font-family: Arial, sans-serif;
+}
+
+.banner-index {
+    width: 100%;
+    min-height: 485px;
+    background-image: url("../assets/images/banner-initial.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /*
+    mudar a posição da imagem de fundo para que ela fique fixada.
+    */
+}
