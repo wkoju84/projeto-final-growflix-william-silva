@@ -9,12 +9,12 @@ O checklist está dividido em categorias que abrangem desde a organização do p
 ### **2\. Arquitetura e Organização de Pastas**
 
 * \[ x \] Os arquivos **HTML** (`index.html` e `home.html`) estão localizados na **raiz do projeto**?  
-* \[ \] A estrutura de pastas segue o padrão exigido?  
+* \[ x \] A estrutura de pastas segue o padrão exigido?  
   * `assets/images` (para imagens oficiais).  
   * `assets/libs/bootstrap-5.3.0` (biblioteca local).  
   * `css/` (arquivos de estilo).  
   * `js/` (arquivos de script).  
-* \[ \] O **Bootstrap (versão 5.3+)** foi baixado e incluído **localmente**, sem o uso de links CDN?
+* \[ x \] O **Bootstrap (versão 5.3+)** foi baixado e incluído **localmente**, sem o uso de links CDN?
 
 ### **3\. Interface e Layout (HTML/CSS/Bootstrap)**
 
